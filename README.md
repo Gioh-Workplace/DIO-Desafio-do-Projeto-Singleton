@@ -45,16 +45,3 @@ src/main/java/br/com/giovani/singleton/
 
 Depois acesse `http://localhost:8080/api/singleton` mais de uma vez e compare os campos `classicSingletonId`, `enumSingletonId` e `springBeanId` — eles permanecem idênticos entre requisições.
 
-## Fluxo Git e Conventional Commits
-
-Este repositório utiliza mensagens no padrão **Conventional Commits**:
-
-- `chore:` — configuração inicial do projeto
-- `feat(escopo):` — nova funcionalidade
-- `test(escopo):` — testes unitários e de integração
-- `docs:` — documentação
-
-Para inspecionar o histórico:
-```bash
-git log --oneline
-```
